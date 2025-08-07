@@ -1,0 +1,118 @@
+{
+  "jual_unit": [
+    {
+      "href": "/penawaran/pt-claster",
+      "status": "Utang",
+      "image": "/illustration/image-card-1.jpeg",
+      "alt": "PenawaranImage",
+      "nama_penawaran": "PT Claster",
+      "kode_penawaran": "CMIH-OBG1-2021",
+      "percent": "50",
+      "time": "16 Hari Tersisa",
+      "dana_terkumpul": "1,000,000",
+      "dana_dibutuhkan": "1,000,000,000"
+    },
+    {
+      "status": "Equity",
+      "image": "/illustration/image-card-2.jpeg",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "percent": "40",
+      "time": "20 Hari Tersisa",
+      "dana_terkumpul": "400,000,000",
+      "dana_dibutuhkan": "1,000,000,000"
+    },
+    {
+      "status": "Equity",
+      "image": "/illustration/image-card-2.jpeg",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "percent": "10",
+      "time": "20 Hari Tersisa",
+      "dana_terkumpul": "1,000,000",
+      "dana_dibutuhkan": "5,000,000,000"
+    },
+    {
+      "status": "Equity",
+      "image": "/illustration/image-card-2.jpeg",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "percent": "10",
+      "time": "20 Hari Tersisa",
+      "dana_terkumpul": "1,000,000",
+      "dana_dibutuhkan": "5,000,000,000"
+    },
+    {
+      "status": "Equity",
+      "image": "/illustration/image-card-2.jpeg",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "percent": "10",
+      "time": "20 Hari Tersisa",
+      "dana_terkumpul": "1,000,000",
+      "dana_dibutuhkan": "5,000,000,000"
+    },
+    {
+      "href": "/penawaran/abadi",
+      "status": "Equity",
+      "image": "/illustration/image-card-2.jpeg",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "percent": "10",
+      "time": "20 Hari Tersisa",
+      "dana_terkumpul": "1,000,000",
+      "dana_dibutuhkan": "5,000,000,000"
+    },
+    {
+      "href": "/penawaran/abadi",
+      "status": "Equity",
+      "image": "/illustration/image-card-2.jpeg",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "percent": "10",
+      "time": "20 Hari Tersisa",
+      "dana_terkumpul": "1,000,000",
+      "dana_dibutuhkan": "5,000,000,000"
+    },
+    {
+      "href": "/penawaran/abadi",
+      "status": "Equity",
+      "image": "/illustration/image-card-2.jpeg",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "percent": "10",
+      "time": "20 Hari Tersisa",
+      "dana_terkumpul": "1,000,000",
+      "dana_dibutuhkan": "5,000,000,000"
+    },
+    {
+      "href": "/penawaran/abadi",
+      "status": "Equity",
+      "image": "/illustration/image-card-2.jpeg",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "percent": "100",
+      "time": "Pendanaan Selesai",
+      "dana_terkumpul": "1,000,000",
+      "dana_dibutuhkan": "5,000,000,000"
+    }
+  ],
+  "detail_jual_unit":[
+    {
+      "status": "Utang",
+      "image": "/illustration/image-card-2.jpeg",
+      "alt":"Rumah-Penawaran",
+      "nama_penawaran": "PT Abadi Sejahtera",
+      "kode_penawaran": "RGDH",
+      "unit_tersisa":"10.000",
+      "minimal_investasi":"100.000",
+      "percent": "40",
+      "time": "20 Hari Tersisa",
+      "dana_terkumpul": "400,000,000",
+      "dana_dibutuhkan": "1,000,000,000",
+      "tenggat_waktu":"28 Maret 2024",
+      "roi":"8%",
+      "jangka_waktu":"6 Bulan"
+    }
+  ]
+}

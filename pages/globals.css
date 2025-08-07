@@ -1,0 +1,498 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .button-secondary {
+    @apply p-2 font-bold bg-white border border-solid rounded shadow border-graysy-1 text-redsy-1 hover:bg-redsy-1 hover:text-white;
+  }
+
+  input[type="file"]::file-selector-button {
+    @apply button-secondary hover:text-redsy-1;
+  }
+}
+
+html {
+  font-family: "Inter";
+  font-style: normal;
+}
+
+.transition-max-h-3 {
+  transition: max-height 0.3s ease;
+}
+
+.hide-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* .gradient-text {
+  background: linear-gradient(90deg, #FFC700, #BA9309, #FFC700, #BA9309, #FFC700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-position: center;
+} */
+
+.gradient-text {
+  background: linear-gradient(90deg, #FFC700, #BA9309, #FFC700, #BA9309, #FFC700);
+  background-size: 200%;
+  background-position: center;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.gradient-bg {
+  background: linear-gradient(to left, #FFC700, #BA9309, #FFC700, #BA9309, #FFC700);
+
+
+}
+
+.hide-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.bg-black-rgba {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* input */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+textarea::-webkit-resizer {
+  background-image: url("/icons/text-area-resize.svg");
+  background-repeat: no-repeat;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none; /* Remove default arrow */
+}
+
+/* carousel */
+.carousel-hero .slick-slider .slick-next {
+  right: 0;
+  width: 2rem;
+  height: 2rem;
+}
+
+.carousel-hero .slick-slider .slick-prev {
+  left: 0;
+  width: 2rem;
+  height: 2rem;
+  z-index: 1;
+}
+
+/* loading */
+#nprogress .bar {
+  background: #0E48BC !important;
+  height: 0.4rem !important;
+}
+
+#nprogress .peg {
+  box-shadow: 0 0 10px #0E48BC, 0 0 5px #0E48BC;
+}
+
+#nprogress .spinner-icon {
+  border-top-color: #0E48BC;
+  border-left-color: #0E48BC;
+}
+
+/* scroll */
+.hide-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* background */
+/* .bg-dots { */
+.dark .bg-dots {
+  background-image: radial-gradient(#ececec2a 12%, #232323 12%);
+  background-position: 0 0;
+  background-size: 25px 25px;
+  width: 100%;
+}
+
+/* input */
+input[type="radio"]:after {
+  width: 17px;
+  height: 17px;
+  border-radius: 15px;
+  top: -2px;
+  left: -1px;
+  position: relative;
+  background-color: #ffffff;
+  content: "";
+  display: inline-block;
+  visibility: visible;
+  border: 2px solid #b8b8b8;
+}
+
+input[type="radio"]:checked:after {
+  width: 17px;
+  height: 17px;
+  /* border-radius: 15px; */
+  top: -2px;
+  left: -1px;
+  position: relative;
+  background-color: #ffffff;
+  display: inline-block;
+  visibility: visible;
+  border: 5px solid #a21d21;
+}
+
+/* react-select */
+.css-1pahdxg-control:hover {
+  border-color: inherit !important;
+}
+
+.css-1pahdxg-control,
+.css-yk16xz-control {
+  border-style: none !important;
+  border-width: 0px !important;
+  background-color: inherit !important;
+  box-shadow: inherit !important;
+}
+
+.css-1okebmr-indicatorSeparator {
+  display: none;
+}
+
+.css-1s2u09g-control {
+  border: inherit !important;
+  background-color: #f9f9f9 !important;
+}
+
+/* font Gethome V2 */
+.font-card {
+  font-family: "Inter";
+  font-style: normal;
+}
+.font-card-italic {
+  font-family: "Inter";
+  font-style: italic;
+}
+
+/* react-slick Banner */
+.slickDot {
+  width: 100%;
+  position: absolute;
+  display: block;
+  list-style: none;
+  text-align: center;
+}
+
+.slickDot li {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  margin: 0 6px;
+  padding: 0;
+}
+
+.slickDot li button {
+  border: none;
+  background: #e6e6e6;
+  color: transparent;
+  cursor: pointer;
+  display: block;
+  height: 1.1vh;
+  width: 1.1vh;
+  border-radius: 12px;
+  line-height: 0;
+}
+
+.slickDot li.slick-active button {
+  background: #871e21;
+}
+
+.slickDot li button:hover,
+.slickDot li button:focus {
+  background: #871e21;
+  outline: 0;
+}
+
+/* Youtube Player */
+
+.video-responsive {
+  overflow: hidden;
+  padding-bottom: 56.25%;
+  position: relative;
+}
+
+.video-responsive iframe {
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+
+/* react-slick Story */
+.slickStory {
+  bottom: 8px;
+  width: 100%;
+  position: absolute;
+  display: block;
+  list-style: none;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.slickStory li {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  margin: 0 4px;
+  padding: 0;
+}
+
+.slickStory li button {
+  border: none;
+  background: #e6e6e6;
+  color: transparent;
+  cursor: pointer;
+  display: block;
+  height: 1vh;
+  width: 1vh;
+  border-radius: 12px;
+  line-height: 0;
+}
+
+.slickStory li.slick-active button {
+  background: #871e21;
+}
+
+.slickStory li button:hover,
+.slickStory li button:focus {
+  background: #871e21;
+  outline: 0;
+}
+
+/* Menyembunyikan dots pada tampilan mobile */
+@media (max-width: 768px) {
+  .slickStory li {
+    display: none;
+  }
+}
+
+
+/* For Webkit-based browsers (Chrome, Safari and Opera) */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* For IE, Edge and Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.text-shadow {
+  text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.6);
+}
+
+input[type="date"]:in-range::-webkit-datetime-edit-year-field,
+input[type="date"]:in-range::-webkit-datetime-edit-month-field,
+input[type="date"]:in-range::-webkit-datetime-edit-day-field,
+input[type="date"]:in-range::-webkit-datetime-edit-text {
+  color: transparent;
+}
+
+/* Banner Dot GetArt */
+.dotGetArt {
+  padding: 0 8px 0 8px;
+  margin: 0 32px 36px 0;
+  position: absolute;
+  display: block;
+  list-style: none;
+  text-align: right;
+  border-radius: 100px;
+  background: rgba(0, 0, 0, 0.3);
+  right: 0;
+  bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .dotGetArt {
+    margin: 0 4px 6px 0;
+    left: auto; /* Reset the left property */
+    text-align: center; /* Center the text */
+  }
+
+  .dotGetArt li button {
+    height: 0.5vh;
+    width: 0.5vh;
+  }
+}
+
+.dotGetArt li {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  margin: 0 2px;
+  padding: 0;
+}
+
+.dotGetArt li button {
+  border: none;
+  background: rgba(255, 255, 255, 0.6);
+  color: transparent;
+  cursor: pointer;
+  display: block;
+  height: 0.8vh;
+  width: 0.8vh;
+  border-radius: 12px;
+  line-height: 0;
+}
+
+.dotGetArt li.slick-active button {
+  background: #ffff;
+}
+
+.dotGetArt li button:hover,
+.dotGetArt li button:focus {
+  background: #ffff;
+  outline: 0;
+}
+
+/* Banner Dot GetArt */
+.dotGetArts {
+  padding: 0 8px;
+  margin: 0 0 16px 0;
+  position: absolute;
+  display: block;
+  list-style: none;
+  text-align: right;
+  border-radius: 100px;
+  background: rgba(0, 0, 0, 0.3);
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+}
+
+.dotGetArts li {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  margin: 0 2px;
+  padding: 0;
+}
+
+.dotGetArts li button {
+  border: none;
+  background: rgba(255, 255, 255, 0.6);
+  color: transparent;
+  cursor: pointer;
+  display: block;
+  height: 0.8vh;
+  width: 0.8vh;
+  border-radius: 12px;
+  line-height: 0;
+}
+
+.dotGetArts li.slick-active button {
+  background: #ffff;
+}
+
+.dotGetArts li button:hover,
+.dotGetArts li button:focus {
+  background: #ffff;
+  outline: 0;
+}
+
+.scroll-snap-type-x {
+  scroll-snap-type: x mandatory;
+}
+
+.scroll-snap-align-start {
+  scroll-snap-align: start;
+}
+
+/* KONSUMEN GETWORK */
+.dotGetKonsumen {
+  padding: 0 8px;
+  margin: 0 0 -30px 0;
+  position: absolute;
+  display: block;
+  list-style: none;
+  text-align: right;
+  border-radius: 100px;
+  background: rgba(0, 0, 0, 0.3);
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -3px;
+}
+.animate-shimmer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0)); 
+  animation: shimmer 1.5s infinite linear; 
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%) skewX(10deg); 
+  }
+  100% {
+    transform: translateX(100%) skewX(10deg); 
+  }
+}
+
+.dotGetKonsumen li {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  margin: 0 2px;
+  padding: 0;
+}
+
+.dotGetKonsumen li button {
+  border: none;
+  background: rgba(255, 255, 255, 0.6);
+  color: transparent;
+  cursor: pointer;
+  display: block;
+  height: 0.8vh;
+  width: 0.8vh;
+  border-radius: 12px;
+  line-height: 0;
+}
+
+.dotGetKonsumen li.slick-active button {
+  background: #ffff;
+}
+
+.dotGetKonsumen li button:hover,
+.dotGetKonsumen li button:focus {
+  background: #ffff;
+  outline: 0;
+}
+
+.scroll-snap-type-x {
+  scroll-snap-type: x mandatory;
+}
+
+.scroll-snap-align-start {
+  scroll-snap-align: start;
+}

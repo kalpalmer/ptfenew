@@ -1,0 +1,139 @@
+{
+    "indonesia": {
+      "provinsi": [
+        {
+          "nama": "Aceh",
+          "ibukota": "Banda Aceh"
+        },
+        {
+          "nama": "Sumatera Utara",
+          "ibukota": "Medan"
+        },
+        {
+          "nama": "Sumatera Barat",
+          "ibukota": "Padang"
+        },
+        {
+          "nama": "Riau",
+          "ibukota": "Pekanbaru"
+        },
+        {
+          "nama": "Jambi",
+          "ibukota": "Jambi"
+        },
+        {
+          "nama": "Sumatera Selatan",
+          "ibukota": "Palembang"
+        },
+        {
+          "nama": "Bengkulu",
+          "ibukota": "Bengkulu"
+        },
+        {
+          "nama": "Lampung",
+          "ibukota": "Bandar Lampung"
+        },
+        {
+          "nama": "Kepulauan Bangka Belitung",
+          "ibukota": "Pangkal Pinang"
+        },
+        {
+          "nama": "Kepulauan Riau",
+          "ibukota": "Tanjung Pinang"
+        },
+        {
+          "nama": "DKI Jakarta",
+          "ibukota": "Jakarta"
+        },
+        {
+          "nama": "Jawa Barat",
+          "ibukota": "Bandung"
+        },
+        {
+          "nama": "Jawa Tengah",
+          "ibukota": "Semarang"
+        },
+        {
+          "nama": "Jawa Timur",
+          "ibukota": "Surabaya"
+        },
+        {
+          "nama": "Daerah Istimewa Yogyakarta",
+          "ibukota": "Yogyakarta"
+        },
+        {
+          "nama": "Banten",
+          "ibukota": "Serang"
+        },
+        {
+          "nama": "Bali",
+          "ibukota": "Denpasar"
+        },
+        {
+          "nama": "Nusa Tenggara Barat",
+          "ibukota": "Mataram"
+        },
+        {
+          "nama": "Nusa Tenggara Timur",
+          "ibukota": "Kupang"
+        },
+        {
+          "nama": "Kalimantan Barat",
+          "ibukota": "Pontianak"
+        },
+        {
+          "nama": "Kalimantan Tengah",
+          "ibukota": "Palangka Raya"
+        },
+        {
+          "nama": "Kalimantan Selatan",
+          "ibukota": "Banjarmasin"
+        },
+        {
+          "nama": "Kalimantan Timur",
+          "ibukota": "Samarinda"
+        },
+        {
+          "nama": "Kalimantan Utara",
+          "ibukota": "Tanjung Selor"
+        },
+        {
+          "nama": "Sulawesi Utara",
+          "ibukota": "Manado"
+        },
+        {
+          "nama": "Sulawesi Tengah",
+          "ibukota": "Palu"
+        },
+        {
+          "nama": "Sulawesi Selatan",
+          "ibukota": "Makassar"
+        },
+        {
+          "nama": "Sulawesi Tenggara",
+          "ibukota": "Kendari"
+        },
+        {
+          "nama": "Gorontalo",
+          "ibukota": "Gorontalo"
+        },
+        {
+          "nama": "Maluku",
+          "ibukota": "Ambon"
+        },
+        {
+          "nama": "Maluku Utara",
+          "ibukota": "Ternate"
+        },
+        {
+          "nama": "Papua Barat",
+          "ibukota": "Manokwari"
+        },
+        {
+          "nama": "Papua",
+          "ibukota": "Jayapura"
+        }
+      ]
+    }
+  }
+  

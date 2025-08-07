@@ -1,0 +1,291 @@
+{
+  "beli_unit": [
+    {
+      "href": "/dashboard/market-secondary/beli-unit/detail-beli-unit",
+      "src": "/icon/DropUp.svg",
+      "saham": "RGDH",
+      "company": "PT Abadi Jaya Sejahtera",
+      "nominal": "IDR 1,500",
+      "value": "0.50%"
+    },
+    {
+      "href": "/dashboard/market-secondary/beli-unit/pt-abadi-jaya-sejahtera",
+      "src": "/icon/DropDownRed.svg",
+      "saham": "GRSH",
+      "company": "PT Gurun Sahara",
+      "nominal": "IDR 1,500",
+      "value": "0.50%"
+    },
+    {
+      "href": "/dashboard/market-secondary/beli-unit/pt-abadi-jaya-sejahtera",
+      "src": "/icon/Circle.svg",
+      "saham": "UIPA",
+      "company": "PT Unilever Indonesia Pertama",
+      "nominal": "IDR 1,500",
+      "value": "0%"
+    },
+    {
+      "href": "/dashboard/market-secondary/beli-unit/pt-abadi-jaya-sejahtera",
+      "src": "/icon/Circle.svg",
+      "saham": "UIPA",
+      "company": "PT Unilever Indonesia Pertama",
+      "nominal": "IDR 1,500",
+      "value": "0%"
+    },
+    {
+      "href": "/dashboard/market-secondary/beli-unit/pt-abadi-jaya-sejahtera",
+      "src": "/icon/Circle.svg",
+      "saham": "UIPA",
+      "company": "PT Unilever Indonesia Pertama",
+      "nominal": "IDR 1,500",
+      "value": "0%"
+    },
+    {
+      "href": "/dashboard/market-secondary/beli-unit/pt-abadi-jaya-sejahtera",
+      "src": "/icon/Circle.svg",
+      "saham": "UIPA",
+      "company": "PT Unilever Indonesia Pertama",
+      "nominal": "IDR 1,500",
+      "value": "0%"
+    }
+  ],
+  "preview_jual_unit": [
+    {
+      "nilai_portofolio": "3.054.000",
+      "saldo_saya": "50.000.000",
+      "beli_pending": "50.000.000",
+      "jual_pending": "0"
+    }
+  ],
+  "jual_unit": [
+    {
+      "href": "/dashboard/market-secondary/jual-unit/pt-propertree",
+      "company": "PT Propertree Investa Cendikia",
+      "saham": "AJSA",
+      "value": "1.056.000",
+      "pot": "+56.000",
+      "percentage": "+5,6%",
+      "unit": "200",
+      "price": "50.100",
+      "avg": "1.000.900"
+    },
+    {
+      "href": "/dashboard/market-secondary/jual-unit/pt-propertree",
+      "company": "PT Roastkuy",
+      "percentage": "-2%",
+      "unit": "200",
+      "price": "50.100",
+      "avg": "1.000.900",
+      "saham": "PBWA",
+      "value": "998.000",
+      "pot": "-2000"
+    },
+    {
+      "href": "/dashboard/market-secondary/jual-unit/pt-propertree",
+      "company": "PT Rilex",
+      "percentage": "0%",
+      "unit": "200",
+      "price": "50.100",
+      "avg": "1.000.900",
+      "saham": "KBRI",
+      "value": "1.000.000",
+      "pot": "0"
+    },
+    {
+      "href": "/dashboard/market-secondary/jual-unit/pt-propertree",
+      "company": "PT Rilex",
+      "percentage": "0%",
+      "unit": "200",
+      "price": "50.100",
+      "avg": "1.000.900",
+      "saham": "KBRI",
+      "value": "1.000.000",
+      "pot": "0"
+    },
+    {
+      "href": "/dashboard/market-secondary/jual-unit/pt-propertree",
+      "company": "PT Rilex",
+      "percentage": "0%",
+      "unit": "200",
+      "price": "50.100",
+      "avg": "1.000.900",
+      "saham": "KBRI",
+      "value": "1.000.000",
+      "pot": "0"
+    },
+    {
+      "href": "/dashboard/market-secondary/jual-unit/pt-propertree",
+      "company": "PT Rilex",
+      "percentage": "0%",
+      "unit": "200",
+      "price": "50.100",
+      "avg": "1.000.900",
+      "saham": "KBRI",
+      "value": "1.000.000",
+      "pot": "0"
+    },
+    {
+      "href": "/dashboard/market-secondary/jual-unit/pt-propertree",
+      "company": "PT Rilex",
+      "percentage": "0%",
+      "unit": "200",
+      "price": "50.100",
+      "avg": "1.000.900",
+      "saham": "KBRI",
+      "value": "1.000.000",
+      "pot": "0"
+    }
+  ],
+  "beli_jual_saham":[
+    {
+      "unit_saya_jual":"200"
+
+    },
+    {
+      "jumlah_jual":"5",
+      "beli_jual":"2,000",
+      "jual_jual":"2,300",
+      "jumlah_dua_jual":"5"
+    },
+    {
+      "jumlah_jual":"1",
+      "beli_jual":"3,150",
+      "jual_jual":"1,300",
+      "jumlah_dua_jual":"7"
+    },
+    {
+      "jumlah_jual":"3",
+      "beli_jual":"3,150",
+      "jual_jual":"1,300",
+      "jumlah_dua_jual":"7"
+    },
+    {
+      "jumlah_jual":"9",
+      "beli_jual":"4,500",
+      "jual_jual":"4,900",
+      "jumlah_dua_jual":"2"
+    }
+  ],
+  "portofolio_jual_unit": [
+    {
+      "href": "/dashboard/market-secondary/jual-unit/pt-propertree",
+      "saham_code_jual": "AJSA",
+      "company_porto_jual": "PT Propertree Investa Cendikia",
+      "market_value_jual": "1.056.000",
+      "pot_gl_jual": "+56.000",
+      "pot_jual":"0,50%",
+      "percent_pot_jual": "+5,6%",
+      "jumlah_unit_jual": "200",
+      "last_price_jual": "50.100",
+      "value_age_jual": "1.056.000",
+      "high_jual":"50,300",
+      "prev_jual":"100,000",
+      "chg_jual":"100,000",
+      "chg_percent_jual":"-0,1%",
+      "low_jual":"50,000",
+      "unit_jual":"50",
+      "total_jual":"3,500,000,000",
+      "prev_idr_jual":"100,000"
+    },
+    {
+      "saham_code_jual": "PBWA",
+      "company_porto_jual": "PT Propertree",
+      "market_value_jual": "998.000",
+      "pot_gl_jual": "-2000",
+      "percent_pot_jual": "-2%",
+      "jumlah_unit_jual": "200",
+      "last_price_jual": "50.100",
+      "value_age_jual": "998.000"
+    },
+    {
+      "saham_code_jual": "PBWA",
+      "company_porto_jual": "PT Propertree",
+      "market_value_jual": "998.000",
+      "pot_gl_jual": "-2000",
+      "percent_pot_jual": "-2%",
+      "jumlah_unit_jual": "200",
+      "last_price_jual": "50.100",
+      "value_age_jual": "998.000"
+    }
+  ],
+  "portofolio_detail_jual_unit": [
+    {
+      "saham_code_detail_jual": "RGDH",
+      "code_detail_jual": "AJSA",
+      "company_porto_detail_jual": "PT Abadi Jaya Sejahtera",
+      "market_value_detail_jual": "998.000",
+      "pot_gl_detail_jual": "-2000",
+      "percent_pot_detail_jual": "-2%",
+      "jumlah_unit_detail_jual": "200",
+      "last_price_detail_jual": "50.100",
+      "value_age_detail_jual": "998.000",
+      "percent_detail_jual": "0,50%"
+    }
+  ],
+  "jual_saham": [
+    {
+      "saham_code_jual_saham": "RGDH",
+      "company_porto_jual_saham": "PT Abadi Jaya Sejahtera",
+      "unit_saya_jual_saham": "200",
+      "last_price_jual_saham": "50.100",
+      "percent_jual_saham": "0,50%",
+      "high_jual_saham": "50,300",
+      "prev_jual_Saham": "100,000",
+      "chg_jual_saham": "100,000",
+      "chg_percent_jual_saham": "-0,1%",
+      "low_jual_saham": "50,0000",
+      "unit_jual_saham": "50",
+      "total_jual_saham": "3,5 Miliar",
+      "prev_low_jual_saham": "100,000"
+    }
+  ],
+  "detail_beli_saham": {
+    "profil": "PT Propertree merupakan perusahaan teknologi finansial yang melayani pendanaan proyek properti yang menghubungkan Mitra Developer dengan masyarakat secara digital. Kami melakukan digitalisasi inklusi pada pendanaan properti yang padat modal menjadi ritel yang lebih terjangkau bagi pendana.",
+    "order_buku": [
+      {
+        "blot": "12",
+        "bid": "5.111",
+        "ask": "5.222",
+        "alot": "12"
+      },
+      {
+        "blot": "10",
+        "bid": "5.000",
+        "ask": "6.000",
+        "alot": "15"
+      },
+      {
+        "blot": "50",
+        "bid": "5.000",
+        "ask": "6.000",
+        "alot": "15"
+      }
+    ],
+    "laporan_keuangan": [
+      {
+        "net_income": "0",
+        "sales_revenue": "0",
+        "per": "0",
+        "eps": "0/L",
+        "dividen_yield": "0 p.a",
+        "dps": "0/L"
+      }
+    ],
+    "fundamental": [
+      {
+        "sales_growth": "0%",
+        "gps": "0%",
+        "opm": "0%",
+        "npm": "0",
+        "market_cap": "0%",
+        "per": "0",
+        "bvps": "0",
+        "pbv": "0",
+        "roa": "0%",
+        "roe": "0%",
+        "ebitda": "0",
+        "debt": "0%"
+      }
+    ]
+  }
+}

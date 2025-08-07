@@ -1,0 +1,61 @@
+
+image: amazon/aws-cli
+
+options:
+  size: 2x
+  
+definitions:
+  services:
+    docker:
+      memory: 7128
+
+  steps:
+    - step: &build
+        name: Build Docker Image
+        services:
+          - docker
+        caches:
+          - docker
+        script:
+          # - echo ${APP_ENV} | base64 -d > .env
+          - docker build -t ${BITBUCKET_REPO_SLUG}:${IMAGE_TAG} .
+          - pipe: atlassian/aws-ecr-push-image:2.1.0
+            variables:
+              AWS_ACCESS_KEY_ID: "${AWS_ACCESS_KEY_ID}" # Optional if already defined in the context.
+              AWS_SECRET_ACCESS_KEY: "${AWS_SECRET_ACCESS_KEY}" # Optional if already defined in the context.
+              AWS_DEFAULT_REGION: "${AWS_DEFAULT_REGION}" # Optional if already defined in the context.
+              IMAGE_NAME: ${BITBUCKET_REPO_SLUG}
+              TAGS: "${IMAGE_TAG}" # Optional
+    - step: &deploy
+        name: Deploy to Server
+        script:
+          - echo "Deploying to Staging environment"
+          - pipe: atlassian/ssh-run:0.4.0
+            variables:
+              SSH_USER: "${SSH_USER}"
+              SERVER: "${SSH_SERVER}"
+              SSH_KEY: "${SSH_KEY}"
+              PORT: "${SSH_PORT}"
+              MODE: "command"
+              COMMAND: "sh ${DEPLOY_FILE}"
+
+pipelines:
+  branches:
+    # Staging State
+    development:
+      - step: 
+          <<: *build
+          deployment: Staging
+      - step: 
+          <<: *deploy
+          deployment: Staging SSH
+
+    # Production State
+    master:
+      - step: 
+          <<: *build
+          deployment: Production
+      - step: 
+          <<: *deploy
+          deployment: Production SSH
+      
